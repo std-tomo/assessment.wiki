@@ -1,0 +1,17 @@
+- {userName}のいいところは声です。{userName}
+- {userName}のいいところはまなざしです。{userName}
+- {userName}のいいところは情熱です。{userName}
+- {userName}のいいところは厳しさです。{userName}
+- {userName}のいいところは知識です。{userName}
+- {userName}のいいところはユニークです。{userName}
+- {userName}のいいところは用心深さです。{userName}
+- {userName}のいいところは見た目です。{userName}
+- {userName}のいいところは決断力です。{userName}
+- {userName}のいいところは思いやりです。{userName}
+- {userName}のいいところは感受性です。{userName}
+- {userName}のいいところは節度です。{userName}
+- {userName}のいいところは好奇心です。{userName}
+- {userName}のいいところは気配りです。{userName}
+- {userName}のいいところはその全てです。{userName}
+- {userName}のいいところは自制心です。{userName}
+- {userName}のいいところは優しさです。{userName}
